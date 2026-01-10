@@ -8,7 +8,7 @@
     "url": "git+https://github.com/jude-io/dolla-streams-funds.git"
   },
   "devDependencies": {
-    "aws-sdk": "^2.370.0",
+    "aws-sdk": "^2.1693.0",
     "babel-cli": "^6.24.1",
     "babel-core": "^6.26.3",
     "babel-eslint": "^10.0.3",
